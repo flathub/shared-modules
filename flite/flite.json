@@ -1,0 +1,25 @@
+{
+    "name": "flite",
+    "no-parallel-make": true,
+    "config-opts": [
+        "--enable-shared",
+        "--with-audio=pulseaudio"
+    ],
+    "cleanup": [
+        "/bin",
+        "/include",
+        "/lib/*.a"
+    ],
+    "sources": [
+        {
+            "type": "git",
+            "url": "https://github.com/festvox/flite.git",
+            "tag": "v2.2",
+            "commit": "e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88"
+        },
+        {
+            "type": "patch",
+            "path": "0001-Ez-peazy.flite.patch"
+        }
+    ]
+}
