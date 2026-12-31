@@ -1,0 +1,39 @@
+{
+    "name": "glfw",
+    "buildsystem": "cmake-ninja",
+    "config-opts": [
+        "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
+        "-DBUILD_SHARED_LIBS:BOOL=ON",
+        "-DGLFW_BUILD_WAYLAND:BOOL=ON",
+        "-DGLFW_BUILD_DOCS:BOOL=OFF"
+    ],
+    "cleanup": [
+        "/include",
+        "/lib/pkgconfig",
+        "/lib/cmake"
+    ],
+    "sources": [
+        {
+            "type": "git",
+            "url": "https://github.com/glfw/glfw.git",
+            "tag": "3.5.1",
+            "commit": "d9d6f0f1f967807ffade6598ea9a631ebaf37a56",
+            "x-checker-data": {
+                "type": "github",
+                "repo": "glfw/glfw"
+            }
+        },
+        {
+            "type": "patch",
+            "path": "0001-Wayland-Partially-implement-glfwSetCursorPos.patch"
+        },
+        {
+            "type": "patch",
+            "path": "0002-Wayland-Implement-glfwSetWindowIcon.patch"
+        },
+        {
+            "type": "patch",
+            "path": "0003-proceed-even-though-no-window-icon-support-on-waylan.patch"
+        }
+    ]
+}

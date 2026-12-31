@@ -12,3 +12,7 @@ update-checker.sh  @flathub/reviewers
 /libsoup/          @hfiguiere
 /luajit/           @ranisalt
 /SDL2/             @tothxa @user1-github
+/flite/            @msduman
+/glfw/             @msduman
+/glxinfo/          @msduman
+/xrandr/           @msduman
